@@ -28,7 +28,7 @@ O objetivo dos testes é verificar se a API atende aos requisitos funcionais e r
 
 | Papel | Responsável | Status |
 |---|---|---|
-| QA | Bruna Costa | Pendente |
+| QA | Bruna Costa | Definido |
 | Desenvolvimento | A definir | Pendente |
 | Responsável pelo projeto | Bruna Costa | Pendente |
 
@@ -37,6 +37,7 @@ O objetivo dos testes é verificar se a API atende aos requisitos funcionais e r
 | Versão | Data | Responsável | Descrição |
 |---|---|---|---|
 | 1.0 | 12/08/2026 | QA | Criação do Plano de Testes |
+| 1.1 | 02/12/2026 | QA | Inclusão/Alteração dos itens fora de escopo |
 
 ---
 
@@ -54,7 +55,7 @@ A API permite:
 - atualizar livros;
 - remover livros.
 
-Não existem, nesta versão:
+Fora de escopo:
 
 - usuários;
 - autores como entidade independente;
